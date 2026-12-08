@@ -1,0 +1,6 @@
+{
+  "name": "ML Research Pipeline V2",
+  "description": "Cloned GitHub repository workspace for m-hesam-moradian/ML-Research-Pipline-V2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
